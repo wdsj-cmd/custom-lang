@@ -1,3 +1,5 @@
 {
-  "tag": "26.3-zh_jqm-r1"
+  "languages": {
+    "zh_jqm": "26.3-zh_jqm-r1"
+  }
 }
